@@ -201,7 +201,6 @@ def build_chart(df, scenario, show_fibs, show_zones):
             x=0.02, xanchor="left", font=dict(size=14, color="#e8e8e8")
         ),
         legend=dict(visible=False),
-        dragmode="pan",
     )
     return fig
 
